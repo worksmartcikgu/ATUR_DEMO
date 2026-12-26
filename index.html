@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ATUR — Urus Kerja, Rancang Hidup, Lebih Tenang</title>
+<meta name="description" content="ATUR membantu cikgu mengurus rekod murid, markah, rekod transit PBD, semakan buku, jadual waktu dan perancangan kerja dalam satu aplikasi. Data disimpan dalam Google Drive cikgu sendiri. RM49 sekali bayar.">
+<meta property="og:title" content="ATUR — Ruang Digital Peribadi Guru">
+<meta property="og:description" content="Urus kerja, rancang hidup, lebih tenang. RM49 sekali bayar, tiada lesen tahunan.">
+<meta property="og:image" content="logo.png">
+<link rel="icon" href="ikon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Plus+Jakarta+Sans:ital,wght@0,400;0,600;0,700;0,800;1,800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="gaya.css">
+</head>
+<body>
+
+<!-- Ikon -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-spark" viewBox="0 0 24 24"><path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8z"/><path d="M19 3v4M17 5h4M5 17v3M3.5 18.5h3"/></symbol>
+  <symbol id="i-laptop" viewBox="0 0 24 24"><rect x="4" y="5" width="16" height="11" rx="2"/><path d="M2 19h20"/></symbol>
+  <symbol id="i-cloud" viewBox="0 0 24 24"><path d="M7 18a4.5 4.5 0 0 1-.6-8.96A6 6 0 0 1 18 8.5a4.75 4.75 0 0 1-.5 9.5z"/></symbol>
+  <symbol id="i-bolt" viewBox="0 0 24 24"><path d="M13 2L4 14h7l-1 8 9-12h-7z"/></symbol>
+  <symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.2"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6"/><circle cx="17" cy="9" r="2.5"/><path d="M15.5 14.2A5 5 0 0 1 21 19"/></symbol>
+  <symbol id="i-chart" viewBox="0 0 24 24"><path d="M5 20V13M10 20V9M15 20V5M20 20v-8"/></symbol>
+  <symbol id="i-checksq" viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="17" height="17" rx="3"/><path d="M8 12.5l3 3 5.5-6"/></symbol>
+  <symbol id="i-book" viewBox="0 0 24 24"><path d="M3 5.5C5.5 4 9 4 12 6c3-2 6.5-2 9-.5V19c-2.5-1.5-6-1.5-9 .5-3-2-6.5-2-9-.5z"/><path d="M12 6v13.5"/></symbol>
+  <symbol id="i-cal" viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="15.5" rx="2.5"/><path d="M3.5 10h17M8 3v4M16 3v4M8 14h2M14 14h2M8 17h2"/></symbol>
+  <symbol id="i-home" viewBox="0 0 24 24"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6h-6v6H4a1 1 0 0 1-1-1z"/></symbol>
+  <symbol id="i-gear" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></symbol>
+  <symbol id="i-bell" viewBox="0 0 24 24"><path d="M6 16V11a6 6 0 0 1 12 0v5l2 2H4z"/><path d="M10 20a2 2 0 0 0 4 0"/></symbol>
+  <symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.4 3.6-8 8-8s8 3.6 8 8"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M15 3l6 6-3 1-4 4 1 5-2 2-4-6-6 6M9 9l4-4"/></symbol>
+  <symbol id="i-chat" viewBox="0 0 24 24"><path d="M12 3a9 9 0 0 0-7.8 13.5L3 21l4.6-1.2A9 9 0 1 0 12 3z"/><path d="M9 9.5c0 3 2.5 5.5 5.5 5.5l1.3-1.3-2-1-1 .8c-1-.4-2-1.4-2.4-2.4l.8-1-1-2z"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+  <symbol id="i-lockcloud" viewBox="0 0 24 24"><path d="M7 17a4.5 4.5 0 0 1-.6-8.96A6 6 0 0 1 18 7.5a4.75 4.75 0 0 1 1.5 9.2"/><rect x="9" y="13" width="7" height="6" rx="1.5"/><path d="M10.5 13v-1.5a2 2 0 0 1 4 0V13"/></symbol>
+  <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+  <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M9 12l2 2 4-4"/></symbol>
+  <symbol id="i-printer" viewBox="0 0 24 24"><path d="M7 9V3h10v6M7 17H4v-6a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v6h-3"/><rect x="7" y="14" width="10" height="7"/></symbol>
+</svg>
+
+<header class="top"><div class="wrap">
+  <a class="logo" href="#utama"><img src="logo.png" alt="ATUR — Kerja lebih teratur, hidup lebih mudah."></a>
+  <nav class="menu">
+    <a href="#utama" class="on">Utama</a><a href="#ciri">Ciri-ciri</a><a href="#kelebihan">Kelebihan</a><a href="#privasi">Privasi</a><a href="#soalan">Soalan Lazim</a><a href="demo.html">Cuba Demo</a>
+    <a class="btn btn-wa" href="https://wa.me/60126748330?text=Saya%20berminat%20dengan%20ATUR" target="_blank" rel="noopener"><svg class="i"><use href="#i-chat"/></svg><span class="t">Saya </span>Berminat</a>
+  </nav>
+</div></header>
+
+<!-- HERO -->
+<section class="hero" id="utama"><div class="wrap">
+  <div>
+    <span class="badge"><svg class="i"><use href="#i-spark"/></svg>Ruang Digital Peribadi Guru</span>
+    <h1>Urus Kerja,<br>Rancang Hidup,<br><em>Lebih Tenang.</em></h1>
+    <svg class="swoosh" viewBox="0 0 230 16" aria-hidden="true"><path d="M3 12C60 3 150 2 227 7" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round"/></svg>
+    <p class="lead">ATUR membantu cikgu mengurus rekod murid, tugasan harian, perancangan kerja dan urusan peribadi dengan lebih tersusun dalam satu aplikasi yang mudah digunakan.</p>
+    <div class="pills">
+      <div class="pill"><svg class="i"><use href="#i-laptop"/></svg>Guna di<br>telefon &amp; komputer</div>
+      <div class="pill"><svg class="i"><use href="#i-cloud"/></svg>Mudah,<br>tersusun</div>
+      <div class="pill"><svg class="i"><use href="#i-bolt"/></svg>Jimat<br>masa</div>
+    </div>
+    <div class="heroCta">
+      <a class="btn btn-demo" href="demo.html"><svg class="i"><use href="#i-spark"/></svg>Cuba Demo Percuma</a>
+      <a class="btn btn-wa" href="https://wa.me/60126748330?text=Saya%20berminat%20dengan%20ATUR" target="_blank" rel="noopener"><svg class="i"><use href="#i-chat"/></svg>Saya Berminat</a>
+    </div>
+    <p class="demoNote">Tiada daftar. Terus cuba dengan data contoh di telefon atau komputer.</p>
+  </div>
+
+  <div class="devices" aria-hidden="true">
+    <div class="laptop">
+      <div class="screen">
+        <div class="app">
+          <div class="side">
+            <div class="lg"><img src="ikon.png" alt="">ATUR</div>
+            <div class="it on"><svg class="i"><use href="#i-home"/></svg>Dashboard</div>
+            <div class="it"><svg class="i"><use href="#i-users"/></svg>My Students</div>
+            <div class="it"><svg class="i"><use href="#i-chart"/></svg>My Exam</div>
+            <div class="it"><svg class="i"><use href="#i-checksq"/></svg>My Transit (PBD)</div>
+            <div class="it"><svg class="i"><use href="#i-book"/></svg>My Book</div>
+            <div class="it"><svg class="i"><use href="#i-cal"/></svg>My Planner</div>
+            <div class="it"><svg class="i"><use href="#i-gear"/></svg>Tetapan</div>
+          </div>
+          <div class="main">
+            <div class="hd">Selamat datang, Cikgu! 👋<span class="ic2"><svg class="i"><use href="#i-bell"/></svg><svg class="i"><use href="#i-user"/></svg></span></div>
+            <div class="tiles">
+              <div class="tile t-blue"><svg class="i"><use href="#i-users"/></svg><b>My Students</b></div>
+              <div class="tile t-purple"><svg class="i"><use href="#i-chart"/></svg><b>My Exam</b></div>
+              <div class="tile t-green"><svg class="i"><use href="#i-checksq"/></svg><b>My Transit (PBD)</b></div>
+              <div class="tile t-orange"><svg class="i"><use href="#i-book"/></svg><b>My Book</b></div>
+              <div class="tile t-pink"><svg class="i"><use href="#i-cal"/></svg><b>My Planner</b></div>
+              <div class="tile t-sky"><svg class="i"><use href="#i-cloud"/></svg><b>Backup</b></div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="base"></div>
+    </div>
+    <div class="phone">
+      <div class="scr">
+        <div class="notch"></div>
+        <div class="ph-hd"><img src="logo.png" alt=""></div>
+        <div class="ttl"><svg class="i"><use href="#i-pin"/></svg>Tugasan Hari Ini</div>
+        <div class="chk"><svg class="i"><use href="#i-check"/></svg>Semak buku latihan</div>
+        <div class="chk"><svg class="i"><use href="#i-check"/></svg>Kemas kini markah</div>
+        <div class="chk"><svg class="i"><use href="#i-check"/></svg>Sedia bahan PdP</div>
+        <div class="chk"><svg class="i"><use href="#i-check"/></svg>Mesyuarat panitia</div>
+      </div>
+    </div>
+  </div>
+</div></section>
+
+<!-- MAKSUD ATUR -->
+<div class="maksud"><div class="wrap">
+  <div class="box">
+    <div class="lbl"><small>Maksud </small><span>ATUR</span></div>
+    <div class="ltr"><div class="L">A</div><b>Atur<br>tugasan</b></div>
+    <div class="ltr"><div class="L">T</div><b>Tersusun<br>rekod</b></div>
+    <div class="ltr"><div class="L">U</div><b>Urus<br>murid</b></div>
+    <div class="ltr"><div class="L">R</div><b>Rancang<br>kerja</b></div>
+  </div>
+</div></div>
+
+<!-- CIRI-CIRI -->
+<section id="ciri"><div class="wrap">
+  <h2 class="h2">Ciri-Ciri Utama ATUR</h2>
+  <div class="feat">
+    <div class="fc c1"><div class="top"><svg class="i"><use href="#i-users"/></svg><h3>My Students</h3></div><p>Profil, foto, biodata, catatan dan galeri murid mengikut kelas.</p></div>
+    <div class="fc c2"><div class="top"><svg class="i"><use href="#i-chart"/></svg><h3>My Exam</h3></div><p>Rekod markah, gred automatik dan peratus lulus.</p></div>
+    <div class="fc c3"><div class="top"><svg class="i"><use href="#i-checksq"/></svg><h3>My Transit (PBD)</h3></div><p>Rekod TP, pilihan silibus dan laporan kelas &amp; individu.</p></div>
+    <div class="fc c4"><div class="top"><svg class="i"><use href="#i-book"/></svg><h3>My Book</h3></div><p>Semakan buku latihan dengan cepat, mudah dan kemas.</p></div>
+    <div class="fc c5"><div class="top"><svg class="i"><use href="#i-cal"/></svg><h3>My Planner</h3></div><p>Kalendar, aktiviti dan peringatan tugasan.</p></div>
+  </div>
+  <div class="extra" id="kelebihan">
+    <div class="ex"><svg class="i"><use href="#i-clock"/></svg><div><b>Jadual Waktu di Dashboard</b><span>Lihat kelas hari ini sepintas lalu. Muat naik gambar jadual dan ATUR membacanya secara automatik.</span></div></div>
+    <div class="ex"><svg class="i"><use href="#i-spark"/></svg><div><b>Silibus PBD sedia guna</b><span>Pilih silibus yang telah disediakan, terus rekod TP untuk setiap Standard Kandungan.</span></div></div>
+    <div class="ex"><svg class="i"><use href="#i-printer"/></svg><div><b>Laporan sedia cetak</b><span>Cetak laporan murid, PBD, markah dan semakan buku dengan satu klik.</span></div></div>
+  </div>
+</div></section>
+
+<!-- PERIBADI -->
+<section class="peribadi"><div class="wrap">
+  <div class="notepad">
+    <h3>Bukan Sekadar<br>Urusan Sekolah...</h3>
+    <div class="r"><svg class="i"><use href="#i-checksq"/></svg>Rancang tugasan sendiri</div>
+    <div class="r"><svg class="i"><use href="#i-checksq"/></svg>Kawal jadual harian</div>
+    <div class="r"><svg class="i"><use href="#i-checksq"/></svg>Simpan nota &amp; idea</div>
+    <div class="r"><svg class="i"><use href="#i-checksq"/></svg>Urus aktiviti peribadi</div>
+    <div class="r" style="border:0"><svg class="i"><use href="#i-checksq"/></svg>Lebih fokus &amp; tenang</div>
+    <svg class="leaf" viewBox="0 0 90 90" aria-hidden="true"><path d="M10 85C20 55 40 30 80 10C70 45 50 70 10 85z" fill="#58B985"/><path d="M10 85C35 60 55 38 80 10" stroke="#2E8B57" stroke-width="2" fill="none"/></svg>
+  </div>
+  <div>
+    <h2>Untuk Keperluan<br>Peribadi Cikgu Juga!</h2>
+    <p>ATUR bukan hanya untuk rekod murid, tetapi juga ruang perancangan dan pengurusan kerja peribadi cikgu agar lebih seimbang, tersusun dan tenang.</p>
+    <div class="cup" aria-hidden="true">
+      <div class="cal"><div class="ch"></div><div class="cg"><i></i><i></i><i class="on"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i class="on"></i><i></i><i></i><i></i><i class="on"></i><i></i><i></i><i></i><i></i><i></i></div></div>
+      <div class="mug"></div>
+    </div>
+  </div>
+</div></section>
+
+<!-- PRIVASI + HARGA -->
+<section class="trust" id="privasi"><div class="wrap">
+  <div class="dr">
+    <div class="drv"><svg class="i"><use href="#i-lockcloud"/></svg></div>
+    <div><h3>Data Anda,<br>Dalam Google Drive Anda</h3><p>Semua rekod disimpan dalam Google Drive cikgu sendiri. Privasi terjamin dan hanya cikgu yang mempunyai akses.</p></div>
+  </div>
+  <ul class="ticks">
+    <li><svg class="i"><use href="#i-check"/></svg>Data tersimpan di akaun Google anda</li>
+    <li><svg class="i"><use href="#i-check"/></svg>Tidak dikongsi dengan guru lain</li>
+    <li><svg class="i"><use href="#i-check"/></svg>Foto murid disimpan secara peribadi</li>
+    <li><svg class="i"><use href="#i-check"/></svg>Backup &amp; pulih data dengan selamat</li>
+  </ul>
+</div></section>
+
+<!-- HARGA -->
+<section class="harga" id="harga"><div class="wrap">
+  <h2 class="h2">Harga</h2>
+  <div class="hg">
+    <div class="hg-badge">MILIK ANDA DENGAN SATU BAYARAN</div>
+    <div class="hg-amt"><small>RM</small>49</div>
+    <div class="hg-tag">Bayaran sekali sahaja</div>
+    <div class="hg-calc">Kurang RM1 seminggu untuk tahun pertama, dan tahun-tahun seterusnya tiada bayaran lagi.</div>
+
+    <p class="hg-intro">Lima fungsi untuk memudahkan urusan harian guru, dalam <b>satu</b> aplikasi.</p>
+
+    <h3>Apa yang cikgu dapat?</h3>
+    <ul>
+      <li><b>My Students</b> – Profil, gambar dan catatan setiap murid. Siap dengan galeri kelas dan pemilih murid rawak.</li>
+      <li><b>My Exam</b> – Masukkan markah, gred dan peratus lulus dikira secara automatik.</li>
+      <li><b>My Transit (PBD)</b> – Rekod TP mengikut standard kandungan, dengan laporan yang sedia untuk dicetak.</li>
+      <li><b>My Book</b> – Jejak penghantaran buku latihan murid tanpa senarai kertas.</li>
+      <li><b>My Planner</b> – Kalendar bulanan, aktiviti dan peringatan tarikh akhir.</li>
+    </ul>
+
+    <h3>Bonus termasuk</h3>
+    <ul class="hg-bonus">
+      <li><b>Dashboard &amp; jadual waktu</b> – Muat naik gambar jadual waktu, ATUR akan membacanya sendiri.</li>
+      <li><b>Perpustakaan silibus PBD</b> – Tak perlu taip standard kandungan satu persatu.</li>
+      <li><b>Data selamat dalam Google Drive cikgu sendiri</b> – Kami tidak menyimpan data murid di pelayan kami.</li>
+      <li><b>Backup &amp; restore</b> – Data tidak hilang walaupun tukar peranti.</li>
+      <li><b>Sokongan melalui WhatsApp</b> – Tanya terus jika ada masalah.</li>
+    </ul>
+
+    <div class="hg-no">
+      <div><span>🚫</span>Tiada langganan bulanan</div>
+      <div><span>🔁</span>Tiada bayaran berulang</div>
+      <div><span>🎁</span>Satu bayaran, lima fungsi</div>
+    </div>
+
+    <p class="hg-close">Kurangkan urusan yang berselerak. Lebihkan masa untuk perkara yang penting.</p>
+  </div>
+</div></section>
+
+<div class="ctaBig">
+  <a class="btn btn-wa" href="https://wa.me/60126748330?text=Saya%20berminat%20dengan%20ATUR" target="_blank" rel="noopener"><svg class="i"><use href="#i-chat"/></svg>Saya Berminat dengan ATUR<svg class="i"><use href="#i-arrow"/></svg></a>
+  <p style="margin-top:14px"><a href="demo.html" style="color:inherit;font-weight:700;text-decoration:underline">Belum pasti? Cuba demo dahulu →</a></p>
+  <div class="note">Hubungi kami melalui WhatsApp. Selepas pembayaran, anda menerima pautan ATUR dan kod pengaktifan.</div>
+</div>
+
+<!-- SOALAN LAZIM -->
+<section id="soalan" style="padding-top:20px"><div class="wrap faq">
+  <h2 class="h2">Soalan Lazim</h2>
+  <details><summary>Bagaimana cara mula menggunakan ATUR?</summary><p>Selepas pembayaran, anda menerima pautan ATUR dan satu kod pengaktifan. Buka pautan dengan akaun Google anda, benarkan akses, masukkan kod, kemudian isi nama dan sekolah. Siap!</p></details>
+  <details><summary>Perlukah saya memasang apa-apa?</summary><p>Tidak. ATUR dibuka melalui pelayar web (Chrome, Safari dan lain-lain) di telefon atau komputer.</p></details>
+  <details><summary>RM49 untuk berapa lama?</summary><p>Bayaran sekali sahaja. Tiada yuran tahunan atau bulanan untuk akaun yang diaktifkan.</p></details>
+  <details><summary>Ada bayaran balik (refund)?</summary><p>Tiada bayaran balik untuk produk digital. Jika ada sebarang pertanyaan, hubungi kami melalui WhatsApp sebelum membuat pembayaran.</p></details>
+  <details><summary>Akaun Google mana yang boleh digunakan?</summary><p>Kami syorkan akaun Gmail peribadi. Sesetengah akaun organisasi, contohnya akaun sekolah, mungkin menyekat aplikasi luar daripada mengakses Google Drive.</p></details>
+  <details><summary>Siapa yang boleh melihat data murid saya?</summary><p>Hanya anda. Data disimpan dalam Google Drive anda sendiri. Penjual ATUR tidak mempunyai akses kepada pangkalan data anda.</p></details>
+  <details><summary>Bolehkah saya berkongsi kod dengan rakan?</summary><p>Tidak. Setiap kod terikat kepada satu akaun Google dan tidak boleh digunakan semula.</p></details>
+  <details><summary>Kenapa Google memaparkan skrin kebenaran?</summary><p>ATUR memerlukan kebenaran untuk mencipta Google Sheet dan folder dalam Drive anda. ATUR hanya mengakses fail yang diciptanya sendiri. Anda boleh membatalkan akses ini pada bila-bila masa di tetapan Akaun Google anda.</p></details>
+</div></section>
+
+<footer><div class="wrap">
+  <div>© <span id="yr"></span> WORKSMARTCIKGU. ATUR — Kerja lebih teratur, hidup lebih mudah.</div>
+  <div><a href="privasi.html">Dasar Privasi</a><a href="terma.html">Terma Penggunaan</a><a href="mailto:worksmartcikgu@gmail.com">Hubungi</a></div>
+</div></footer>
+
+<script>
+document.getElementById('yr').textContent = new Date().getFullYear();
+// Tanda menu aktif ikut seksyen
+(function () {
+  var links = [].slice.call(document.querySelectorAll('nav.menu a[href^="#"]:not(.btn)'));
+  var secs = links.map(function (a) { return document.querySelector(a.getAttribute('href')); });
+  function onScroll() {
+    var y = window.scrollY + 120, cur = 0;
+    secs.forEach(function (s, i) { if (s && s.getBoundingClientRect().top + window.scrollY <= y) cur = i; });
+    links.forEach(function (a, i) { a.classList.toggle('on', i === cur); });
+  }
+  window.addEventListener('scroll', onScroll, { passive: true }); onScroll();
+})();
+</script>
+</body>
+</html>

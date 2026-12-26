@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dasar Privasi — ATUR</title>
+<link rel="icon" href="ikon.png">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="gaya.css">
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="logo" href="index.html"><img src="logo.png" alt="ATUR"></a>
+  <nav class="menu"><a class="btn btn-g" href="index.html">← Laman utama</a></nav>
+</div></header>
+
+<main class="doc">
+  <h1>Dasar Privasi ATUR</h1>
+  <p class="upd">Berkuat kuasa: 1 Januari 2027</p>
+
+  <p>Dasar ini menerangkan cara aplikasi web <b>ATUR</b> ("aplikasi") yang dikendalikan oleh WORKSMARTCIKGU ("kami") mengumpul, menggunakan dan melindungi maklumat apabila anda menggunakannya. Dengan menggunakan ATUR, anda bersetuju dengan dasar ini.</p>
+
+  <div class="box"><b>Ringkasan:</b> Semua data yang anda masukkan ke dalam ATUR, termasuk data murid, disimpan dalam <b>Google Drive dan Google Sheets akaun anda sendiri</b>. Kami tidak menyimpan data tersebut di pelayan kami dan tidak mempunyai akses kepadanya.</div>
+
+  <h2>1. Cara ATUR berfungsi</h2>
+  <p>ATUR ialah aplikasi Google Apps Script yang dijalankan <b>menggunakan akaun Google anda sendiri</b>. Semasa anda mula menggunakannya, ATUR mencipta satu folder bernama "ATUR" dan satu Google Sheet pangkalan data dalam Google Drive anda. Semua rekod anda disimpan di situ dan dimiliki oleh anda.</p>
+
+  <h2>2. Maklumat yang dikumpul dan tujuannya</h2>
+  <table>
+    <tr><th>Maklumat</th><th>Disimpan di</th><th>Tujuan</th></tr>
+    <tr><td>Alamat emel akaun Google anda</td><td>Sistem lesen kami (Script Properties projek ATUR)</td><td>Mengesahkan lesen anda dan mengikat kod pengaktifan kepada akaun anda</td></tr>
+    <tr><td>Nama guru, nama sekolah, tetapan</td><td>Google Sheet dalam Drive anda</td><td>Memaparkan maklumat dalam aplikasi dan laporan</td></tr>
+    <tr><td>Data murid (nama, kelas, biodata, foto, markah, rekod PBD, semakan buku, catatan)</td><td>Google Sheet dan folder dalam Drive anda</td><td>Fungsi utama aplikasi</td></tr>
+    <tr><td>Jadual waktu, tugasan dan aktiviti</td><td>Google Sheet dan folder dalam Drive anda</td><td>Dashboard dan perancang</td></tr>
+    <tr><td>Jadual waktu, program dan tugasan (hanya jika Notifikasi Telefon dihidupkan)</td><td>Kalendar "ATUR" dalam Google Calendar anda</td><td>Peringatan di telefon melalui aplikasi Google Calendar</td></tr>
+    <tr><td>Log audit (tindakan dalam aplikasi)</td><td>Google Sheet dalam Drive anda</td><td>Rekod keselamatan untuk rujukan anda sendiri</td></tr>
+  </table>
+  <p>Kami tidak meminta, menyimpan atau memproses kata laluan murid.</p>
+
+  <h2>3. Kebenaran Google (OAuth) yang digunakan</h2>
+  <table>
+    <tr><th>Kebenaran</th><th>Sebab diperlukan</th></tr>
+    <tr><td>Lihat alamat emel anda (<code>userinfo.email</code>)</td><td>Mengenal pasti akaun anda dan mengesahkan lesen</td></tr>
+    <tr><td>Lihat, sunting, cipta dan padam fail Google Drive yang digunakan dengan aplikasi ini sahaja (<code>drive.file</code>)</td><td>Mencipta folder ATUR, menyimpan foto murid, fail jadual waktu dan backup. ATUR <b>tidak</b> boleh melihat fail lain dalam Drive anda.</td></tr>
+    <tr><td>Lihat, sunting, cipta dan padam hamparan Google Sheets (<code>spreadsheets</code>)</td><td>Membaca dan menulis pangkalan data ATUR anda, dan membaca pustaka silibus PBD yang disediakan oleh kami</td></tr>
+    <tr><td>Sambung ke perkhidmatan luar (<code>script.external_request</code>)</td><td>Menghantar dokumen DSKP atau gambar jadual waktu ke Google Gemini API untuk dibaca secara automatik (lihat bahagian 4)</td></tr>
+    <tr><td>Cipta kalendar Google sekunder dan urus acara di dalamnya sahaja (<code>calendar.app.created</code>)</td><td>Jika anda menghidupkan <b>Notifikasi Telefon</b>, ATUR mencipta kalendar bernama "ATUR" dan menyalin jadual waktu, program dan tugasan beserta peringatan. ATUR <b>tidak</b> boleh membaca atau mengubah kalendar lain anda.</td></tr>
+    <tr><td>Urus pencetus skrip (<code>script.scriptapp</code>)</td><td>Menjalankan backup automatik mingguan jika anda menghidupkannya</td></tr>
+  </table>
+
+  <h2>4. Pemprosesan oleh Google Gemini</h2>
+  <p>Ciri <b>Jana TP dari DSKP</b> dan <b>bacaan automatik jadual waktu</b> menghantar fail yang anda pilih (dokumen DSKP atau gambar/PDF jadual waktu) ke Google Gemini API untuk diekstrak. Data murid <b>tidak</b> dihantar. Ciri ini hanya berjalan apabila anda menekan butangnya. Pemprosesan oleh Google tertakluk kepada terma dan dasar privasi Google. Jika ATUR menggunakan peringkat percuma Gemini API, Google mungkin menggunakan kandungan yang dihantar (dokumen DSKP atau gambar jadual) untuk menambah baik produknya. Jangan muat naik dokumen yang mengandungi maklumat sulit.</p>
+
+  <h2>5. Penggunaan data daripada Google API</h2>
+  <p>Penggunaan dan pemindahan maklumat yang diterima daripada Google API oleh ATUR kepada mana-mana aplikasi lain akan mematuhi <a href="https://developers.google.com/terms/api-services-user-data-policy" target="_blank" rel="noopener">Google API Services User Data Policy</a>, termasuk keperluan <i>Limited Use</i>.</p>
+  <p>Kami tidak menjual, menyewa atau berkongsi data anda dengan pihak ketiga, dan tidak menggunakannya untuk pengiklanan atau untuk melatih model kecerdasan buatan.</p>
+
+  <h2>6. Perkongsian data</h2>
+  <p>Data dalam Drive anda tidak dikongsi dengan sesiapa oleh ATUR. Foto murid dan fail disimpan secara peribadi tanpa pautan awam. Jika anda sendiri berkongsi fail daripada Drive anda, perkongsian itu di bawah kawalan anda.</p>
+
+  <h2>7. Keselamatan</h2>
+  <p>ATUR mengesahkan identiti anda melalui log masuk Google dan memastikan setiap guru hanya boleh membuka pangkalan data miliknya sendiri. Pemulihan backup memerlukan pengesahan anda dan tidak menindih data secara automatik.</p>
+
+  <h2>8. Penyimpanan dan pemadaman data</h2>
+  <ul>
+    <li>Data anda kekal dalam Drive anda selagi anda tidak memadamnya, termasuk selepas lesen tamat.</li>
+    <li>Untuk memadam semua data ATUR: padam folder <b>ATUR</b> dan Google Sheet <b>ATUR_DATABASE_2027</b> dalam Google Drive anda.</li>
+    <li>Untuk memadam kalendar "ATUR": tekan <b>Matikan</b> di Tetapan → Notifikasi Telefon, atau padam kalendar itu dalam Google Calendar.</li>
+    <li>Untuk membatalkan akses ATUR: buka <a href="https://myaccount.google.com/connections" target="_blank" rel="noopener">myaccount.google.com/connections</a>, pilih ATUR dan buang akses.</li>
+    <li>Untuk memadam rekod lesen (emel anda) daripada sistem kami: hubungi kami di alamat di bawah.</li>
+  </ul>
+
+  <h2>9. Kanak-kanak</h2>
+  <p>ATUR digunakan oleh guru. Murid tidak log masuk atau menggunakan aplikasi ini secara langsung. Guru bertanggungjawab memastikan maklumat murid yang dimasukkan mematuhi peraturan sekolah dan undang-undang yang berkuat kuasa, termasuk Akta Perlindungan Data Peribadi 2010.</p>
+
+  <h2>10. Perubahan dasar</h2>
+  <p>Kami mungkin mengemas kini dasar ini dari semasa ke semasa. Tarikh berkuat kuasa di atas akan dikemas kini apabila terdapat perubahan.</p>
+
+  <h2>11. Hubungi kami</h2>
+  <p>WORKSMARTCIKGU<br>Emel: <a href="mailto:worksmartcikgu@gmail.com">worksmartcikgu@gmail.com</a><br>WhatsApp: <a href="https://wa.me/60126748330" target="_blank" rel="noopener">60126748330</a></p>
+</main>
+
+<footer><div class="wrap">
+  <div>© <span id="yr"></span> WORKSMARTCIKGU</div>
+  <div><a href="index.html">Laman utama</a><a href="terma.html">Terma Penggunaan</a></div>
+</div></footer>
+<script>document.getElementById('yr').textContent = new Date().getFullYear();</script>
+</body>
+</html>
